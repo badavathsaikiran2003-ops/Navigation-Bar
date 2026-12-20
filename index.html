@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bootstrap Test</title>
+
+    <!-- Bootstrap CSS -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css"
+    />
+  </head>
+
+  <body>
+
+    <!-- Navbar: Creates the navigation bar -->
+    <nav class="navbar navbar-expand-lg bg-danger">
+      <div class="container">
+
+        <!-- Website name -->
+        <a href="#" class="navbar-brand text-white">My Website</a>
+
+        <!-- class: Bootstrap button styling
+             type: Normal button, not form submit
+             data-bs-toggle: Show or hide the menu
+             data-bs-target: Targets the element with id="mynav" -->
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#mynav">
+
+          <!-- Hamburger icon -->
+          <span class="navbar-toggler-icon"></span>
+
+        </button>
+
+        <!-- Collapsible navigation menu -->
+        <div class="collapse navbar-collapse" id="mynav">
+
+          <!-- ms-auto pushes navigation links to the right -->
+          <ul class="navbar-nav ms-auto">
+
+            <!-- Home link -->
+            <li class="nav-item">
+              <a href="#" class="nav-link text-white">Home</a>
+            </li>
+
+            <!-- About link -->
+            <li class="nav-item">
+              <a href="#" class="nav-link text-white">About</a>
+            </li>
+
+            <!-- Contact link -->
+            <li class="nav-item">
+              <a href="#" class="nav-link text-white">Contact</a>
+            </li>
+
+          </ul>
+        </div>
+
+      </div>
+    </nav>
+
+    <!-- Bootstrap JavaScript: Makes the hamburger button work -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  </body>
+</html>
